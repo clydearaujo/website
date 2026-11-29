@@ -59,7 +59,7 @@ img{max-width:100%;display:block}
 .mark{background:var(--lime);color:var(--bg);padding:0 10px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* Hero */
-.hero{padding-top:112px;padding-bottom:88px;display:flex;flex-direction:column;gap:30px}
+.hero{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:30px}
 .actions{display:flex;flex-wrap:wrap;gap:14px}
 .proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px 24px;border-top:1px solid var(--line-strong);padding-top:28px;margin-bottom:96px}
 .proof div{display:flex;flex-direction:column;gap:6px}
