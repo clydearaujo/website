@@ -110,9 +110,16 @@ document.addEventListener('click', function (e) {
   var t = document.querySelector('.vo-track'), b = document.querySelectorAll('.vo-btn');
   if (!t || b.length < 2) return;
   function step() { var c = t.querySelector('.vo-card'); return c ? c.getBoundingClientRect().width + 24 : 0; }
-  function upd() { b[0].disabled = t.scrollLeft < 4; b[1].disabled = t.scrollLeft + t.clientWidth > t.scrollWidth - 4; }
+  /* Arrow motion: 'go' replays the nudge on each press, 'end' the small bump when an arrow switches off */
+  function replay(el, c) { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); }
+  function upd() {
+    var d0 = t.scrollLeft < 4, d1 = t.scrollLeft + t.clientWidth > t.scrollWidth - 4;
+    if (d0 && !b[0].disabled) replay(b[0], 'end');
+    if (d1 && !b[1].disabled) replay(b[1], 'end');
+    b[0].disabled = d0; b[1].disabled = d1;
+  }
   for (var i = 0; i < b.length; i++) (function (x) {
-    x.addEventListener('click', function () { t.scrollBy({ left: step() * Number(x.getAttribute('data-vo')) }); });
+    x.addEventListener('click', function () { replay(x, 'go'); t.scrollBy({ left: step() * Number(x.getAttribute('data-vo')) }); });
   })(b[i]);
   t.addEventListener('scroll', upd, { passive: true });
   window.addEventListener('resize', upd);
