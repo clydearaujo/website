@@ -43,6 +43,7 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('[data-lang]');
   if (!a) return;
   try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (err) {}
+  try { sessionStorage.setItem('langvt', '1'); } catch (err) {} /* lets the next page run the pill slide */
   var path = location.pathname;
   if (path !== '/' && path !== '/index.html' && path !== '/de/' && path !== '/de/index.html') return;
   var base = a.getAttribute('data-base') || a.getAttribute('href').split('#')[0];
