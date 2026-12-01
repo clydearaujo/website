@@ -492,3 +492,13 @@ section[id]{scroll-margin-top:96px}
   .burger:active{transform:scale(.9);transition-duration:.09s;transition-timing-function:ease-out}
 }
 @media (prefers-reduced-motion:reduce){.menu>.wrap,.menu li:nth-child(n),.burger,.burger i,.lang-switch{transition:none!important}}
+/* Language pill, every browser: after a language switch the page's head script sets
+   data-lang-arrive, and the pill slides in from the other language's slot. Where the browser
+   runs the cross-page transition above, the script removes the attribute before first paint. */
+@media (prefers-reduced-motion:no-preference){
+  @keyframes lang-arrive{from{transform:translateX(var(--lang-from))}}
+  [data-lang-arrive] .lang-switch{overflow:hidden}
+  [data-lang-arrive] .lang-switch .lang-cur{animation:lang-arrive .55s var(--spring-panel) backwards}
+  [data-lang-arrive] .lang-switch .lang-cur:first-child{--lang-from:100%}
+  [data-lang-arrive] .lang-switch .lang-cur:last-child{--lang-from:-100%}
+}
