@@ -132,9 +132,9 @@ show(ws[0]);var go=function(){i++;if(i<ws.length){show(ws[i]);setTimeout(go,520)
     viz.forEach(function (v) { v.classList.add('viz-anim'); vio.observe(v); });
   }
 
-  // 8b. Education tags pop in, one after another, the first time their card is on screen
+  // 8b. Education tags and the Signals legend chips pop in, one after another, the first time their card is on screen
   // (the Education panel is hidden until its tab is chosen, so this runs when it opens)
-  var tagRows = [].slice.call(document.querySelectorAll('.ab-tags'));
+  var tagRows = [].slice.call(document.querySelectorAll('.ab-tags, .calls'));
   if (tagRows.length && hasIO && !reduce) {
     var tio = new IntersectionObserver(function (es) {
       var n = 0;
