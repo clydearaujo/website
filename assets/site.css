@@ -502,3 +502,15 @@ section[id]{scroll-margin-top:96px}
   [data-lang-arrive] .lang-switch .lang-cur:first-child{--lang-from:100%}
   [data-lang-arrive] .lang-switch .lang-cur:last-child{--lang-from:-100%}
 }
+/* Quote gallery arrows: the arrow kicks in its direction and springs back, the button gives
+   under the finger, and the arrow that switches off at either end gives a small bump. */
+.vo-btn{--dir:1}.vo-btn[data-vo="-1"]{--dir:-1}
+.vo-g{display:block}
+@media (prefers-reduced-motion:no-preference){
+  .vo-btn{transition:border-color .15s ease,opacity .2s ease,transform .35s var(--spring-soft)}
+  .vo-btn:not(:disabled):active{transform:scale(.9);transition-duration:.15s,.2s,.09s}
+  @keyframes arrow-nudge{0%{transform:none;animation-timing-function:ease-out}16%{transform:translateX(calc(var(--dir) * 10px));animation-timing-function:var(--spring-elastic)}100%{transform:none}}
+  .vo-btn.go .vo-g{animation:arrow-nudge .8s}
+  @keyframes arrow-bump{0%{transform:none;animation-timing-function:ease-out}25%{transform:translateX(calc(var(--dir) * 6px));animation-timing-function:var(--spring-soft)}100%{transform:none}}
+  .vo-btn.end{animation:arrow-bump .5s}
+}
