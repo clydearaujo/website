@@ -102,3 +102,25 @@ document.addEventListener('click', function (e) {
   window.addEventListener('resize', upd);
   upd();
 })();
+
+/* Smooth scrolling (Lenis, self-hosted). Mouse and trackpad devices only: phones and tablets keep
+   native scrolling and never download the file. Skipped for reduced motion and data saver.
+   Loaded after the page has finished loading, so it cannot delay first render. */
+(function () {
+  var mm = window.matchMedia;
+  if (!mm || !mm('(hover: hover) and (pointer: fine)').matches) return;
+  if (mm('(prefers-reduced-motion: reduce)').matches) return;
+  if (navigator.connection && navigator.connection.saveData) return;
+  var start = function () {
+    var s = document.createElement('script');
+    s.src = '/assets/lenis.min.js?v=1';
+    s.async = true;
+    s.onload = function () {
+      if (!window.Lenis) return;
+      try { new window.Lenis({ autoRaf: true, anchors: true, allowNestedScroll: true, stopInertiaOnNavigate: true }); } catch (e) {}
+    };
+    document.head.appendChild(s);
+  };
+  var idle = function () { if (window.requestIdleCallback) requestIdleCallback(start, { timeout: 2000 }); else setTimeout(start, 200); };
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+})();
