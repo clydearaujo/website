@@ -432,3 +432,23 @@ section[id]{scroll-margin-top:96px}
 .hero .h1-long.h1-sub{max-width:900px;font-size:clamp(24px,3vw,38px);line-height:1.22}
 @media (max-width:760px){.hero-nums{display:grid;grid-template-columns:1fr 1fr;gap:22px 0}.hero-nums li{padding:0 0 0 18px}.hero-nums li:nth-child(odd){padding-left:0;border-left:0}}
 @media (max-width:380px){.hero-nums span{font-size:11.5px;letter-spacing:.08em}.hero-nums li{padding-left:14px}}
+/* Spring motion: sliding pill on the About tabs, elastic pop-in for education tags.
+   The cubic-bezier lines are the fallback for browsers without linear() easing. */
+:root{--spring-soft:cubic-bezier(.34,1.4,.64,1);--spring-elastic:cubic-bezier(.34,1.7,.64,1)}
+@supports (transition-timing-function:linear(0,1)){:root{
+--spring-soft:linear(0,0.044,0.154,0.301,0.463,0.623,0.767,0.888,0.983,1.052,1.096,1.12,1.126,1.121,1.107,1.088,1.068,1.047,1.029,1.014,1.002,0.993,0.988,0.985,0.984,0.985,0.987,0.989,0.991,0.994,0.996,0.998,1);
+--spring-elastic:linear(0,0.067,0.242,0.479,0.735,0.973,1.165,1.296,1.362,1.368,1.324,1.248,1.155,1.061,0.978,0.916,0.877,0.862,0.868,0.89,0.922,0.957,0.991,1.019,1.039,1.049,1.051,1.046,1.036,1.024,1.011,0.999,0.99,0.984,0.981,0.981,0.984,0.988,0.993,0.998,1.002,1.005,1.007,1.007,1.007,1.005,1.004,1.002,1)}}
+.ab-tabs.has-thumb{position:relative;overflow:hidden}
+.ab-tabs.has-thumb button{position:relative;z-index:1}
+.ab-tabs.has-thumb button[aria-selected="true"]{background:none}
+.ab-thumb{position:absolute;left:0;top:0;width:var(--w,0);height:var(--h,0);border-radius:999px;background:var(--lavender);transform:translate(var(--x,0),var(--y,0));pointer-events:none}
+.ab-tabs.thumb-ready .ab-thumb{transition:transform .55s var(--spring-soft),width .3s ease}
+.ab-tabs.thumb-ready{transition:transform .35s var(--spring-soft)}
+.ab-tabs.thumb-ready:active{transform:scale(.97);transition-duration:.09s;transition-timing-function:ease-out}
+@keyframes tag-pop{from{transform:translateY(8px) scale(.8)}}
+@keyframes tag-fade{from{opacity:0}}
+.ab-tags.tags-anim span{opacity:0}
+.ab-tags.tags-anim.in span{opacity:1;animation:tag-pop .9s var(--spring-elastic) backwards,tag-fade .18s ease-out backwards;animation-delay:calc(var(--i,0) * 70ms + var(--card,0) * 120ms)}
+.ab-tags span:nth-child(2){--i:1}.ab-tags span:nth-child(3){--i:2}.ab-tags span:nth-child(4){--i:3}
+@media (prefers-reduced-motion:reduce){.ab-thumb,.ab-tabs{transition:none!important}.ab-tags.tags-anim span{opacity:1;animation:none}}
+.ab-tabs.has-thumb button:focus-visible{outline-offset:-3px}
