@@ -132,6 +132,22 @@ show(ws[0]);var go=function(){i++;if(i<ws.length){show(ws[i]);setTimeout(go,520)
     viz.forEach(function (v) { v.classList.add('viz-anim'); vio.observe(v); });
   }
 
+  // 8b. Education tags pop in, one after another, the first time their card is on screen
+  // (the Education panel is hidden until its tab is chosen, so this runs when it opens)
+  var tagRows = [].slice.call(document.querySelectorAll('.ab-tags'));
+  if (tagRows.length && hasIO && !reduce) {
+    var tio = new IntersectionObserver(function (es) {
+      var n = 0;
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.style.setProperty('--card', n++);
+        e.target.classList.add('in');
+        tio.unobserve(e.target);
+      });
+    }, { threshold: 0.2 });
+    tagRows.forEach(function (r) { r.classList.add('tags-anim'); tio.observe(r); });
+  }
+
   // 9. Career timeline line fills as the reader scrolls through it
   var ctl = document.querySelector('#career .timeline');
   if (ctl && !reduce) {

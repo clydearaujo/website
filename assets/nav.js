@@ -71,6 +71,15 @@ document.addEventListener('click', function (e) {
 (function () {
   var tabs = [].slice.call(document.querySelectorAll('.ab-tabs [role="tab"]'));
   if (!tabs.length) return;
+  /* Sliding pill under the selected tab (without it, the selected button keeps its own background) */
+  var list = tabs[0].parentNode, thumb = document.createElement('span');
+  thumb.className = 'ab-thumb'; thumb.setAttribute('aria-hidden', 'true');
+  list.insertBefore(thumb, list.firstChild); list.classList.add('has-thumb');
+  var place = function () {
+    var t = list.querySelector('[aria-selected="true"]'); if (!t || !t.offsetWidth) return;
+    thumb.style.setProperty('--x', t.offsetLeft + 'px'); thumb.style.setProperty('--y', t.offsetTop + 'px');
+    thumb.style.setProperty('--w', t.offsetWidth + 'px'); thumb.style.setProperty('--h', t.offsetHeight + 'px');
+  };
   var show = function (t, focus) {
     tabs.forEach(function (b) {
       var on = b === t;
@@ -80,7 +89,13 @@ document.addEventListener('click', function (e) {
       if (p) p.classList.toggle('on', on);
     });
     if (focus) t.focus();
+    place();
   };
+  place();
+  requestAnimationFrame(function () { requestAnimationFrame(function () { list.classList.add('thumb-ready'); }); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+  window.addEventListener('load', place);
+  if ('ResizeObserver' in window) new ResizeObserver(place).observe(list); else window.addEventListener('resize', place);
   tabs.forEach(function (b, i) {
     b.addEventListener('click', function () { show(b); });
     b.addEventListener('keydown', function (e) {
