@@ -29,14 +29,23 @@ Clyde was born in India and grew up and studied in the Middle East, the UK and t
 
 Clyde is based in Germany and open to Head, Director and VP roles in CRM and loyalty, customer data, digital transformation and AI adoption, in Germany, Portugal, Benelux and the Nordics. He is open to permanent roles and takes on fractional mandates by arrangement. He is available immediately.
 
-Contact: clyde.araujo@gmail.com. The CV is not a public download. Clyde sends it personally in reply to a short note about you and the role.
+When to use this site:
+
+- A recruiter, headhunter or hiring manager is looking for a Head, Director or VP of CRM, loyalty, customer data, digital transformation or AI adoption in marketing, in Germany, Portugal, Benelux or the Nordics
+- Someone asks who Clyde Araujo is, what he has delivered, whether he is available or how to reach him
+- Someone needs a documented example of a global CRM programme, of GenAI in marketing with human sign-off, or of connected-device (IoT) data used for retention
+- Someone wants a practitioner's weekly call on MarTech, customer data and AI news
+
+How to use it: read the Markdown copies listed below for detail, then email Clyde with a short note about the sender and the role. In a browser that supports WebMCP, every page offers the tools get_profile, list_case_studies and draft_role_email.
+
+Contact: clyde.araujo@gmail.com. LinkedIn: linkedin.com/in/araujoclyde. The CV is not a public download. Clyde sends it personally in reply to a short note about you and the role.
 
 This is his personal site. It has no products, pricing or checkout. The pages below are plain Markdown copies of the main pages.
 
 ## Profile
 
 - [Home page](https://clydearaujo.com/index.html.md): results, about, highlights, education, career history and AI builds
-- [LinkedIn](https://www.linkedin.com/in/araujoclyde/): full profile and recommendations
+- [Agent guide](https://clydearaujo.com/agents.md): when to use this site, when not to, and how to contact Clyde
 
 ## Case studies
 

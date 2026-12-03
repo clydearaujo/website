@@ -1,0 +1,58 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Clyde Araujo",
+    "documentationUrl": "https://clydearaujo.com/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:clydearaujo.com:site:home",
+      "displayName": "Clyde Araujo: profile, case studies and Signals",
+      "type": "text/html",
+      "url": "https://clydearaujo.com/",
+      "description": "Personal site of Clyde Araujo, a senior CRM, customer data and MarTech leader based in Germany. Results, career history, three case studies and weekly Signals.",
+      "tags": ["profile", "crm", "customer-data", "martech", "case-studies"],
+      "representativeQueries": [
+        "who is Clyde Araujo and which roles is he open to",
+        "senior CRM and customer data leader available in Germany",
+        "case study of a global CRM programme with a business case and results"
+      ],
+      "trustManifest": {
+        "identity": "https://clydearaujo.com",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:clydearaujo.com:llms:txt",
+      "displayName": "Clyde Araujo llms.txt",
+      "type": "text/markdown",
+      "url": "https://clydearaujo.com/llms.txt",
+      "description": "Index for AI assistants: third-person profile, roles and regions, contact details and links to Markdown copies of the main pages.",
+      "tags": ["llms.txt", "profile", "docs"],
+      "representativeQueries": [
+        "summary of Clyde Araujo's experience and results",
+        "how to contact Clyde Araujo about a role or request his CV"
+      ],
+      "trustManifest": {
+        "identity": "https://clydearaujo.com",
+        "identityType": "https"
+      }
+    },
+    {
+      "identifier": "urn:air:clydearaujo.com:agents:md",
+      "displayName": "Clyde Araujo agents.md",
+      "type": "text/markdown",
+      "url": "https://clydearaujo.com/agents.md",
+      "description": "Guidance for AI agents: when to use this site, when not to, and how to read it or contact Clyde.",
+      "tags": ["agents.md", "instructions"],
+      "representativeQueries": [
+        "when should an agent use clydearaujo.com",
+        "which tools does clydearaujo.com offer to browser agents"
+      ],
+      "trustManifest": {
+        "identity": "https://clydearaujo.com",
+        "identityType": "https"
+      }
+    }
+  ]
+}

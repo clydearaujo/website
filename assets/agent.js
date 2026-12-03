@@ -46,7 +46,7 @@
     }
   });
   reg({
-    name: 'contact_about_role',
+    name: 'draft_role_email',
     description: 'Opens an email draft to Clyde Araujo about a role, or to request his CV, in the user\'s own mail app. Nothing is sent automatically: the user reviews and sends the email.',
     inputSchema: {
       type: 'object',
@@ -63,7 +63,7 @@
       var subject = (a.request_cv ? 'CV request: ' : 'Role: ') + (a.role || '') + (a.company ? ' at ' + a.company : '');
       var url = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + (a.message ? '&body=' + encodeURIComponent(a.message) : '');
       location.href = url;
-      return { status: 'draft_opened', to: EMAIL, subject: subject, note: 'The user must review and send the email.' };
+      return { status: 'draft_opened', to: EMAIL, note: 'The user must review and send the email.' };
     }
   });
 })();
