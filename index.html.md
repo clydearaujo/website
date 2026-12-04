@@ -20,7 +20,7 @@ I owned CRM targets for lifetime value, retention, engagement and member growth,
 |---|---|---|---|
 | 2026 to now | Upskilling and Applied AI builds | | Weekly Signals on customer data, MarTech and AI, plus AI tools I build and use for my own projects. |
 | 2022 to 2026 | Head of Global eCRM, SalonLab IoT, Schwarzkopf Professional | Henkel, Düsseldorf | Owned CRM and customer data for a B2B2C IoT platform: +15% first-time conversion, +20% repeat purchase rate. |
-| 2020 to 2022 | Head of Global eCRM | Henkel, Düsseldorf | Secured and led a €14M programme, rolled out to 12 markets. Across the programme, 2M to 5M consumers in two years and +25% incremental net sales in the lead market. |
+| 2020 to 2022 | Head of Global eCRM | Henkel, Düsseldorf | Secured and led a €14M programme, rolled out to 12 markets. Across the programme, 2M to 5M consumers in two years and +25% incremental net sales in the lead market. Also built Henkel's first AI wash label scanner in-house for Ask Team Clean. |
 | 2018 to 2020 | Global Senior Manager Customer Experience and CRM | Henkel, Chief Digital Office | Led the global CRM audit and built the business cases behind the €14M investment. |
 | 2016 to 2018 | Senior Manager Consumer Experience Western Europe | Huawei, Düsseldorf | Co-owned e-commerce P&L execution across 9 Western European markets: €11M in direct-to-consumer revenue and 7 handset launches. |
 | 2011 to 2016 | eCommerce Customer Experience, then Senior Customer Experience Specialist | METRO AG, Düsseldorf | Ran web personalisation across 24 markets and the conversion playbook across 6 core markets: cart abandonment −9%, B2B onboarding drop-off −45%. |
@@ -42,6 +42,7 @@ I owned CRM targets for lifetime value, retention, engagement and member growth,
 - 2022: Guest lecturer, [WHU Otto Beisheim School of Management](https://www.whu.edu/de/fakultaet-forschung/marketing-and-sales-group/strategie-und-marketing/gastvortraege/). Why the traditional consumer packaged goods model is giving way to digital business models (Omnichannel Business Marketing BSc).
 - 2021 to 2024: Member, I-COM ID Resolution Council.
 - 2021 to 2022: Board observer, Sampler.
+- 2020: Henkel's first AI wash label scanner, [Ask Team Clean](https://www.askteamclean.com/gb/en/exclusive/washlabel-scanner.html). Clothing care labels use symbols most people can't read. I spotted that gap, built the investment case and oversaw the in-house build with my team and IT. Live in one country, the scanner drew 10% of all platform visits there.
 - 2019: Speaker, DMEXCO. “Make CRM Sexy Again”.
 
 ## Education

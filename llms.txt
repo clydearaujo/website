@@ -13,6 +13,7 @@ What he has delivered:
 
 How he works with AI:
 
+- In 2020 he identified that consumers can't read the symbols on clothing care labels, built the investment case and oversaw the in-house build of Henkel's first AI-driven wash label scanner on Ask Team Clean, Henkel's global CRM platform for consumer engagement. Live in one country, it drew 10% of platform visits there
 - At Henkel he initiated and governed a GenAI pilot for campaign copy and assets. In one market it cut asset production time by 60 to 70%
 - He builds his own Claude skills and scheduled agent workflows. One is a council of sub-agents that pressure-tests decisions based on the System 1 and System 2 reasoning developed by Daniel Kahneman
 - He trained at INSEAD (AI Strategy), Harvard Business School Online (Leading with Finance), Thunderbird School of Global Management (Global Marketing in the Fourth Industrial Revolution) and Anthropic Academy (Claude 101, Model Context Protocol, Building Effective Human-Agent Teams)
