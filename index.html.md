@@ -42,7 +42,7 @@ I owned CRM targets for lifetime value, retention, engagement and member growth,
 - 2022: Guest lecturer, [WHU Otto Beisheim School of Management](https://www.whu.edu/de/fakultaet-forschung/marketing-and-sales-group/strategie-und-marketing/gastvortraege/). Why the traditional consumer packaged goods model is giving way to digital business models (Omnichannel Business Marketing BSc).
 - 2021 to 2024: Member, I-COM ID Resolution Council.
 - 2021 to 2022: Board observer, Sampler.
-- 2020: Henkel's first AI wash label scanner, [Ask Team Clean](https://www.askteamclean.com/gb/en/exclusive/washlabel-scanner.html). Clothing care labels use symbols most people can't read. I spotted that gap, built the investment case and oversaw the in-house build with my team and IT. Live in one country, the scanner drew 10% of all platform visits there.
+- 2020: Henkel's first AI wash label scanner, [Ask Team Clean](https://www.allyoucare-byhenkel.com/de/de/tipps-tricks/waschtipps/der-waschsymbol-scanner-dein-neuer-wasche-helfer.html). Clothing care labels use symbols most people can't read. I spotted that gap, built the investment case and oversaw the in-house build with my team and IT. Live in one country, the scanner drew 10% of all platform visits there.
 - 2019: Speaker, DMEXCO. “Make CRM Sexy Again”.
 
 ## Education
