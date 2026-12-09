@@ -72,11 +72,10 @@ Degree: Bachelor of Arts, Saginaw Valley State University
 ## Builds: working AI, not slides about AI
 
 - **SEO & GEO audit, Lisbon.** Pro bono, I diagnosed why [Luzzi](https://luzzilisbon.com/), Andaz Lisbon's rooftop restaurant and a 2026 Restaurant & Bar Design Awards winner, was hard to find in search engines and AI chatbots, then delivered a solution ready to implement on its website.
-- **Kahneman Council (AI skill, human in the loop).** Five reviewers judge a decision independently. A Chair modelled on Thinking, Fast and Slow then checks their reasoning for anchoring, sunk cost and overconfidence. I set the assumptions and make the final call.
+- **Kahneman Council (AI skill, human decision authority).** Five reviewers judge a decision independently. A Chair modelled on Thinking, Fast and Slow then checks their reasoning for anchoring, sunk cost and overconfidence. I set the assumptions and make the final call.
 - **My OGSM (AI skill, strategy).** Turns a problem into one page: one Objective, Goals that matter, Strategies and Measures that track them. When the path is unclear, it asks for data. Then Kahneman Council sanity-checks the plan in a loop.
-- **Agentic loops.** The pipeline behind this site scans sources weekly and drafts each Signals entry with citations. Nothing goes live until I've checked every fact and signed it off.
+- **Agentic loops (human decision authority).** The pipeline behind this site scans sources weekly and drafts each Signals entry with citations. Nothing goes live until I've checked every fact and signed it off.
 - **Loyalty playbook.** When AI assistants shop for people, points, rewards and member prices stay hidden behind the app login. I've drafted a playbook to open those offers to AI assistants without giving up first-party data or human sign-off.
-- **Agent readiness of this site.** [Ora](https://ora.ai/score/clydearaujo.com), an independent scanner, rated how well AI assistants can read and use this site: 43 out of 100. One evening of fixes later it scored 72. I stopped there because a score should follow the goal. The remaining points reward features for sites that sell something. This one has a single job: help a recruiter find me and get in touch.
 
 The instructions for Kahneman Council and My OGSM are free. Ask me.
 

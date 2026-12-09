@@ -18,6 +18,8 @@ I set up the pilot and the rules it ran by, so brand teams could use GenAI in re
 
 Asset production time fell by 60 to 70%, which sped up campaigns.
 
+Human Decision Authority
+
 ## Human in the loop
 
 A person stayed in the loop at every stage:
